@@ -2,13 +2,13 @@
   "status": "success",
   "version": "AlphaForge v12 - Fineco NAV Reale",
   "message": "Portafoglio Fineco v12 aggiornato e dashboard generata.",
-  "started_at": "2026-11-28T02:00:36+00:00",
-  "finished_at": "2026-11-28T02:01:18+00:00",
+  "started_at": "2026-11-30T20:16:38+00:00",
+  "finished_at": "2026-11-30T20:17:27+00:00",
   "details": [
     {
       "script": "generate_real_portfolio.py",
       "returncode": 0,
-      "stdout_tail": "te dello screenshot. OK\nLU0981915779 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\nIE000DWG3DP6 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\nIE0005TOUMC7 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\nIE000KTYLDC4 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\n",
+      "stdout_tail": "screenshot. OK\nIE00BD2PJG29 | NAV NUOVO | OK\nLU0261952682 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. OK\nLU0981915779 | NAV NUOVO | OK\nIE000DWG3DP6 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\nIE0005TOUMC7 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\nIE000KTYLDC4 | NESSUNA NOVITA | Nessuna quotazione pubblica piu recente dello screenshot. Pagina raggiunta, ma NAV/data o ISIN non verificabili\n",
       "stderr_tail": ""
     },
     {
@@ -62,19 +62,19 @@
     {
       "script": "generate_news_radar.py",
       "returncode": 0,
-      "stdout_tail": "News radar generato: 22 notizie, 7 strumenti\n",
+      "stdout_tail": "News radar generato: 25 notizie, 7 strumenti\n",
       "stderr_tail": ""
     },
     {
       "script": "generate_live_snapshot.py",
       "returncode": 0,
-      "stdout_tail": "r': 25000.0, 'pac_mensile_eur': 300.0, 'capitale_versato_eur': 25900.0, 'controvalore_attuale_eur': 25626.16, 'valore_attuale_eur': 25626.16, 'margine_netto_eur': -315.84, 'margine_netto_pct': -1.22, 'proiezione_3m_base_eur': 26348.66, 'proiezione_1y_base_eur': 28391.08, 'fonte_prevalente': 'Fineco manuale se compilato; altrimenti proxy live automatico', 'decisione_sintesi': 'Mantieni ma non aumentare le parti deboli', 'messaggio': \"Streamlit aggiorna dati/proxy all'apertura. Il controvalore Fineco esatto richiede export o inserimento dei valori reali; il proxy live e' una stima di mercato.\"}\n",
+      "stdout_tail": "eur': 25000.0, 'pac_mensile_eur': 300.0, 'capitale_versato_eur': 26200.0, 'controvalore_attuale_eur': 26432.53, 'valore_attuale_eur': 26432.53, 'margine_netto_eur': 190.53, 'margine_netto_pct': 0.73, 'proiezione_3m_base_eur': 27744.05, 'proiezione_1y_base_eur': 31845.87, 'fonte_prevalente': 'Fineco manuale se compilato; altrimenti proxy live automatico', 'decisione_sintesi': 'Mantieni ma non aumentare le parti deboli', 'messaggio': \"Streamlit aggiorna dati/proxy all'apertura. Il controvalore Fineco esatto richiede export o inserimento dei valori reali; il proxy live e' una stima di mercato.\"}\n",
       "stderr_tail": ""
     },
     {
       "script": "generate_fund_decisions.py",
       "returncode": 0,
-      "stdout_tail": "Fineco decision cockpit aggiornato: 7 strumenti, margine netto -315.84 EUR, decisione: Mantieni ma non aumentare le parti deboli\n",
+      "stdout_tail": "Fineco decision cockpit aggiornato: 7 strumenti, margine netto 190.53 EUR, decisione: Mantieni ma non aumentare le parti deboli\n",
       "stderr_tail": ""
     },
     {
