@@ -1,13 +1,13 @@
 {
   "version": "AlphaForge v9.1 News Radar",
-  "generated_at": "2026-11-30T23:28:03+00:00",
+  "generated_at": "2026-12-01T03:51:41+00:00",
   "disclaimer": "Il bias e' una lettura automatica di notizie e momentum, non una previsione o raccomandazione.",
   "funds": [
     {
       "ISIN": "IE0003YRHWF4",
       "Nome Strumento": "Sustainable Future Connectivity FAM Fund",
       "Categoria AlphaForge": "Tecnologia e AI",
-      "News trovate": 2,
+      "News trovate": 1,
       "News Score Totale": -1,
       "Bias prossimi giorni": "Attenzione / pressione negativa",
       "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
@@ -25,10 +25,10 @@
       "ISIN": "LU0981915779",
       "Nome Strumento": "Core Dividend",
       "Categoria AlphaForge": "Dividend globale",
-      "News trovate": 1,
-      "News Score Totale": -1,
-      "Bias prossimi giorni": "Attenzione / pressione negativa",
-      "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
+      "News trovate": 5,
+      "News Score Totale": 2,
+      "Bias prossimi giorni": "Potenzialmente favorevole",
+      "Cosa fare": "Scenario favorevole: non inseguire, usare PAC/ingressi graduali"
     },
     {
       "ISIN": "IE0005TOUMC7",
@@ -53,18 +53,18 @@
       "Nome Strumento": "Fineco AM Passive Underlyings 8",
       "Categoria AlphaForge": "Multi asset crescita",
       "News trovate": 5,
-      "News Score Totale": -2,
-      "Bias prossimi giorni": "Attenzione / pressione negativa",
-      "Cosa fare": "Scenario negativo: non aumentare esposizione, monitorare supporti/NAV"
+      "News Score Totale": 1,
+      "Bias prossimi giorni": "Potenzialmente favorevole",
+      "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
     },
     {
       "ISIN": "LU0261952682",
       "Nome Strumento": "Fidelity Euro 50 Index Fund",
       "Categoria AlphaForge": "Europa",
       "News trovate": 5,
-      "News Score Totale": 1,
+      "News Score Totale": 2,
       "Bias prossimi giorni": "Potenzialmente favorevole",
-      "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
+      "Cosa fare": "Scenario favorevole: non inseguire, usare PAC/ingressi graduali"
     }
   ]
 }
