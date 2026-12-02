@@ -1,16 +1,16 @@
 {
   "version": "AlphaForge v9.1 News Radar",
-  "generated_at": "2026-12-02T13:51:16+00:00",
+  "generated_at": "2026-12-02T15:39:33+00:00",
   "disclaimer": "Il bias e' una lettura automatica di notizie e momentum, non una previsione o raccomandazione.",
   "funds": [
     {
       "ISIN": "IE0003YRHWF4",
       "Nome Strumento": "Sustainable Future Connectivity FAM Fund",
       "Categoria AlphaForge": "Tecnologia e AI",
-      "News trovate": 1,
-      "News Score Totale": 1,
-      "Bias prossimi giorni": "Potenzialmente favorevole",
-      "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
+      "News trovate": 0,
+      "News Score Totale": 0,
+      "Bias prossimi giorni": "Neutro: nessuna notizia rilevante trovata",
+      "Cosa fare": "Nessuna azione: attendere nuove notizie o aggiornare manualmente"
     },
     {
       "ISIN": "IE00BD2PJG29",
@@ -25,10 +25,10 @@
       "ISIN": "LU0981915779",
       "Nome Strumento": "Core Dividend",
       "Categoria AlphaForge": "Dividend globale",
-      "News trovate": 0,
-      "News Score Totale": 0,
-      "Bias prossimi giorni": "Neutro: nessuna notizia rilevante trovata",
-      "Cosa fare": "Nessuna azione: attendere nuove notizie o aggiornare manualmente"
+      "News trovate": 5,
+      "News Score Totale": 2,
+      "Bias prossimi giorni": "Potenzialmente favorevole",
+      "Cosa fare": "Scenario favorevole: non inseguire, usare PAC/ingressi graduali"
     },
     {
       "ISIN": "IE0005TOUMC7",
