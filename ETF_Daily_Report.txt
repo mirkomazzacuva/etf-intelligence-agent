@@ -1,20 +1,20 @@
 AlphaForge v11 Live Value Cockpit
-Aggiornato il 03/12/2026 12:41
+Aggiornato il 03/12/2026 15:53
 
 Capitale versato: 26200.0 EUR
-Valore attuale: 26691.06 EUR
-Margine netto: 449.06 EUR
-Proiezione 3M base: 28443.34 EUR
-Proiezione 1Y base: 34073.27 EUR
+Valore attuale: 26833.8 EUR
+Margine netto: 591.8 EUR
+Proiezione 3M base: 28717.83 EUR
+Proiezione 1Y base: 34828.15 EUR
 Decisione sintesi: Mantieni ma non aumentare le parti deboli
 
 Nota: il margine esatto richiede il controvalore Fineco reale. Le proiezioni sono scenari, non previsioni garantite.
 
 Decisioni per fondo:
-- Sustainable Future Connectivity FAM Fund: margine 19.39 EUR, 1Y 2682.03 EUR, Tieni PAC, non aumentare peso
-- FAM MSCI Emerging Markets Index Fund: margine -21.06 EUR, 1Y 2565.81 EUR, Tieni PAC, non aumentare peso
-- Core Dividend: margine 144.35 EUR, 1Y 6016.12 EUR, Tieni PAC, non aumentare peso
-- Fineco AM Passive Underlyings 7: margine 88.11 EUR, 1Y 5763.99 EUR, Tieni
-- Fineco AM Passive Underlyings 6: margine 88.11 EUR, 1Y 5763.99 EUR, Tieni
-- Fineco AM Passive Underlyings 8: margine 88.11 EUR, 1Y 5763.99 EUR, Tieni
-- Fidelity Euro 50 Index Fund: margine 42.05 EUR, 1Y 5517.34 EUR, Tieni PAC, non aumentare peso
+- Sustainable Future Connectivity FAM Fund: margine 21.33 EUR, 1Y 2684.32 EUR, Tieni PAC, non aumentare peso
+- FAM MSCI Emerging Markets Index Fund: margine -14.35 EUR, 1Y 2640.18 EUR, Tieni PAC, non aumentare peso
+- Core Dividend: margine 169.06 EUR, 1Y 6106.57 EUR, Tieni PAC, non aumentare peso
+- Fineco AM Passive Underlyings 7: margine 118.87 EUR, 1Y 5929.72 EUR, Tieni
+- Fineco AM Passive Underlyings 6: margine 118.87 EUR, 1Y 5929.72 EUR, Tieni
+- Fineco AM Passive Underlyings 8: margine 118.87 EUR, 1Y 5929.72 EUR, Tieni
+- Fidelity Euro 50 Index Fund: margine 59.15 EUR, 1Y 5607.92 EUR, Tieni PAC, non aumentare peso

@@ -1,12 +1,12 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-03T13:40:33+01:00",
+    "updated_at_rome": "2026-12-03T16:52:20+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25714.69,
+    "market_value_eur": 25759.38,
     "cost_basis_eur": 25646.2,
-    "margin_eur": 68.49,
-    "margin_pct": 0.27,
+    "margin_eur": 113.18,
+    "margin_pct": 0.44,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
     "confirmed_initial_pac_principal_eur": 600.0,
@@ -99,11 +99,11 @@
       "Quote_attuali": 406.273,
       "Prezzo_medio_carico_EUR": 12.32176,
       "Costo_carico_EUR": 5006.0,
-      "Controvalore_EUR": 5088.16,
-      "Margine_EUR": 82.16,
-      "Rendimento_pct": 1.64,
-      "NAV_attuale_EUR": 12.524,
-      "Data_ultimo_dato": "2026-11-27",
+      "Controvalore_EUR": 5132.85,
+      "Margine_EUR": 126.85,
+      "Rendimento_pct": 2.53,
+      "NAV_attuale_EUR": 12.634,
+      "Data_ultimo_dato": "2026-11-30",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -111,7 +111,7 @@
       "PAC_mensile_EUR": 0.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 21,
+      "Numero_punti_NAV": 22,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4"
     },
     {
@@ -965,6 +965,14 @@
       "ISIN": "LU0981915779",
       "Data_NAV": "2026-11-27",
       "NAV_EUR": "12.524000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "LU0981915779",
+      "Data_NAV": "2026-11-30",
+      "NAV_EUR": "12.634000",
       "Fonte": "Fineco Asset Management",
       "URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
