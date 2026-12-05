@@ -1,12 +1,12 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-05T00:13:23+01:00",
+    "updated_at_rome": "2026-12-05T02:49:46+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25809.06,
+    "market_value_eur": 25802.27,
     "cost_basis_eur": 25646.2,
-    "margin_eur": 162.86,
-    "margin_pct": 0.64,
+    "margin_eur": 156.07,
+    "margin_pct": 0.61,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
     "confirmed_initial_pac_principal_eur": 600.0,
@@ -30,11 +30,11 @@
       "Quote_attuali": 2.062,
       "Prezzo_medio_carico_EUR": 148.69059,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 265.28,
-      "Margine_EUR": -41.32,
-      "Rendimento_pct": -13.48,
-      "NAV_attuale_EUR": 128.652,
-      "Data_ultimo_dato": "2026-12-02",
+      "Controvalore_EUR": 268.58,
+      "Margine_EUR": -38.02,
+      "Rendimento_pct": -12.4,
+      "NAV_attuale_EUR": 130.252,
+      "Data_ultimo_dato": "2026-12-03",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -42,7 +42,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 25,
+      "Numero_punti_NAV": 26,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5"
     },
     {
@@ -53,11 +53,11 @@
       "Quote_attuali": 1.981,
       "Prezzo_medio_carico_EUR": 154.77031,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 285.55,
-      "Margine_EUR": -21.05,
-      "Rendimento_pct": -6.87,
-      "NAV_attuale_EUR": 144.145,
-      "Data_ultimo_dato": "2026-12-02",
+      "Controvalore_EUR": 289.04,
+      "Margine_EUR": -17.56,
+      "Rendimento_pct": -5.73,
+      "NAV_attuale_EUR": 145.908,
+      "Data_ultimo_dato": "2026-12-03",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -65,7 +65,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 22,
+      "Numero_punti_NAV": 23,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund"
     },
     {
@@ -76,11 +76,11 @@
       "Quote_attuali": 169.78,
       "Prezzo_medio_carico_EUR": 29.50288,
       "Costo_carico_EUR": 5009.0,
-      "Controvalore_EUR": 4910.03,
-      "Margine_EUR": -98.97,
-      "Rendimento_pct": -1.98,
-      "NAV_attuale_EUR": 28.92,
-      "Data_ultimo_dato": "2026-12-03",
+      "Controvalore_EUR": 4896.45,
+      "Margine_EUR": -112.55,
+      "Rendimento_pct": -2.25,
+      "NAV_attuale_EUR": 28.84,
+      "Data_ultimo_dato": "2026-12-04",
       "Fonte_ultimo_dato": "Borsa Italiana",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -88,7 +88,7 @@
       "PAC_mensile_EUR": 0.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 27,
+      "Numero_punti_NAV": 28,
       "Fonte_URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it"
     },
     {
@@ -386,6 +386,14 @@
       "Qualita": "NAV datato per ISIN; fonte pubblica"
     },
     {
+      "ISIN": "IE0003YRHWF4",
+      "Data_NAV": "2026-12-03",
+      "NAV_EUR": "130.252000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
       "ISIN": "IE0005TOUMC7",
       "Data_NAV": "2026-09-09",
       "NAV_EUR": "126.612",
@@ -610,6 +618,14 @@
       "Qualita": "NAV datato per ISIN; fonte pubblica"
     },
     {
+      "ISIN": "IE00BD2PJG29",
+      "Data_NAV": "2026-12-03",
+      "NAV_EUR": "145.908000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
       "ISIN": "LU0261952682",
       "Data_NAV": "2026-09-11",
       "NAV_EUR": "29.330",
@@ -821,6 +837,14 @@
       "ISIN": "LU0261952682",
       "Data_NAV": "2026-12-03",
       "NAV_EUR": "28.920000",
+      "Fonte": "Borsa Italiana",
+      "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "LU0261952682",
+      "Data_NAV": "2026-12-04",
+      "NAV_EUR": "28.840000",
       "Fonte": "Borsa Italiana",
       "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
