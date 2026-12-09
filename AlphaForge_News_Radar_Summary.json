@@ -1,6 +1,6 @@
 {
   "version": "AlphaForge v9.1 News Radar",
-  "generated_at": "2026-12-08T21:58:31+00:00",
+  "generated_at": "2026-12-09T00:06:52+00:00",
   "disclaimer": "Il bias e' una lettura automatica di notizie e momentum, non una previsione o raccomandazione.",
   "funds": [
     {
@@ -25,9 +25,9 @@
       "ISIN": "LU0981915779",
       "Nome Strumento": "Core Dividend",
       "Categoria AlphaForge": "Dividend globale",
-      "News trovate": 4,
-      "News Score Totale": 0,
-      "Bias prossimi giorni": "Neutro / da monitorare",
+      "News trovate": 5,
+      "News Score Totale": 1,
+      "Bias prossimi giorni": "Potenzialmente favorevole",
       "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
     },
     {
@@ -62,7 +62,7 @@
       "Nome Strumento": "Fidelity Euro 50 Index Fund",
       "Categoria AlphaForge": "Europa",
       "News trovate": 5,
-      "News Score Totale": -3,
+      "News Score Totale": -5,
       "Bias prossimi giorni": "Attenzione / pressione negativa",
       "Cosa fare": "Scenario negativo: non aumentare esposizione, monitorare supporti/NAV"
     }
