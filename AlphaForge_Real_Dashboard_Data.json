@@ -1,7 +1,7 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-12T11:08:16+01:00",
+    "updated_at_rome": "2026-12-15T04:41:30+01:00",
     "snapshot_date": "2026-10-29",
     "market_value_eur": 25697.17,
     "cost_basis_eur": 25646.2,
@@ -80,7 +80,7 @@
       "Margine_EUR": -212.72,
       "Rendimento_pct": -4.25,
       "NAV_attuale_EUR": 28.25,
-      "Data_ultimo_dato": "2026-12-11",
+      "Data_ultimo_dato": "2026-12-14",
       "Fonte_ultimo_dato": "Borsa Italiana",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -88,7 +88,7 @@
       "PAC_mensile_EUR": 0.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 33,
+      "Numero_punti_NAV": 34,
       "Fonte_URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it"
     },
     {
@@ -964,6 +964,14 @@
     {
       "ISIN": "LU0261952682",
       "Data_NAV": "2026-12-11",
+      "NAV_EUR": "28.250000",
+      "Fonte": "Borsa Italiana",
+      "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "LU0261952682",
+      "Data_NAV": "2026-12-14",
       "NAV_EUR": "28.250000",
       "Fonte": "Borsa Italiana",
       "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
