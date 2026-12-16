@@ -1,10 +1,10 @@
 {
   "version": "AlphaForge v12 - Fineco NAV Reale",
-  "updated_at_rome": "2026-12-16T18:59:01+01:00",
+  "updated_at_rome": "2026-12-16T20:56:54+01:00",
   "snapshot_date": "2026-10-29",
-  "market_value_eur": 25608.2,
+  "market_value_eur": 25607.4,
   "cost_basis_eur": 25646.2,
-  "margin_eur": -38.0,
+  "margin_eur": -38.8,
   "margin_pct": -0.15,
   "initial_oneoff_eur": 25000.0,
   "pac_monthly_eur": 300.0,

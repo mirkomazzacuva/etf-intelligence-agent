@@ -1,11 +1,11 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-16T18:59:01+01:00",
+    "updated_at_rome": "2026-12-16T20:56:54+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25608.2,
+    "market_value_eur": 25607.4,
     "cost_basis_eur": 25646.2,
-    "margin_eur": -38.0,
+    "margin_eur": -38.8,
     "margin_pct": -0.15,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
@@ -30,11 +30,11 @@
       "Quote_attuali": 2.062,
       "Prezzo_medio_carico_EUR": 148.69059,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 252.65,
-      "Margine_EUR": -53.95,
-      "Rendimento_pct": -17.6,
-      "NAV_attuale_EUR": 122.527,
-      "Data_ultimo_dato": "2026-12-14",
+      "Controvalore_EUR": 251.85,
+      "Margine_EUR": -54.75,
+      "Rendimento_pct": -17.86,
+      "NAV_attuale_EUR": 122.138,
+      "Data_ultimo_dato": "2026-12-15",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -42,7 +42,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 33,
+      "Numero_punti_NAV": 34,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5"
     },
     {
@@ -445,6 +445,14 @@
       "ISIN": "IE0003YRHWF4",
       "Data_NAV": "2026-12-14",
       "NAV_EUR": "122.527000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "IE0003YRHWF4",
+      "Data_NAV": "2026-12-15",
+      "NAV_EUR": "122.138000",
       "Fonte": "Fineco Asset Management",
       "URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
