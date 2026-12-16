@@ -1,11 +1,11 @@
 AlphaForge v11 Live Value Cockpit
-Aggiornato il 16/12/2026 06:34
+Aggiornato il 16/12/2026 07:42
 
 Capitale versato: 26200.0 EUR
 Valore attuale: 25998.2 EUR
 Margine netto: -243.8 EUR
-Proiezione 3M base: 26840.77 EUR
-Proiezione 1Y base: 29457.94 EUR
+Proiezione 3M base: 26840.76 EUR
+Proiezione 1Y base: 29457.93 EUR
 Decisione sintesi: Tieni ora, ma porta al consulente i fondi da confrontare
 
 Nota: il margine esatto richiede il controvalore Fineco reale. Le proiezioni sono scenari, non previsioni garantite.
@@ -17,4 +17,4 @@ Decisioni per fondo:
 - Fineco AM Passive Underlyings 7: margine -46.09 EUR, 1Y 4850.43 EUR, Tieni ma confronta
 - Fineco AM Passive Underlyings 6: margine -46.09 EUR, 1Y 4850.43 EUR, Tieni ma confronta
 - Fineco AM Passive Underlyings 8: margine -46.09 EUR, 1Y 4850.43 EUR, Tieni ma confronta
-- Fidelity Euro 50 Index Fund: margine -58.69 EUR, 1Y 4922.91 EUR, Tieni PAC, non aumentare peso
+- Fidelity Euro 50 Index Fund: margine -58.69 EUR, 1Y 4922.9 EUR, Tieni PAC, non aumentare peso
