@@ -1,12 +1,12 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-17T19:26:09+01:00",
+    "updated_at_rome": "2026-12-17T21:32:46+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25496.33,
+    "market_value_eur": 25493.82,
     "cost_basis_eur": 25646.2,
-    "margin_eur": -149.87,
-    "margin_pct": -0.58,
+    "margin_eur": -152.38,
+    "margin_pct": -0.59,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
     "confirmed_initial_pac_principal_eur": 600.0,
@@ -53,11 +53,11 @@
       "Quote_attuali": 1.981,
       "Prezzo_medio_carico_EUR": 154.77031,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 272.64,
-      "Margine_EUR": -33.96,
-      "Rendimento_pct": -11.08,
-      "NAV_attuale_EUR": 137.63,
-      "Data_ultimo_dato": "2026-12-11",
+      "Controvalore_EUR": 270.13,
+      "Margine_EUR": -36.47,
+      "Rendimento_pct": -11.89,
+      "NAV_attuale_EUR": 136.361,
+      "Data_ultimo_dato": "2026-12-15",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -65,7 +65,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 29,
+      "Numero_punti_NAV": 30,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund"
     },
     {
@@ -741,6 +741,14 @@
       "ISIN": "IE00BD2PJG29",
       "Data_NAV": "2026-12-11",
       "NAV_EUR": "137.630000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "IE00BD2PJG29",
+      "Data_NAV": "2026-12-15",
+      "NAV_EUR": "136.361000",
       "Fonte": "Fineco Asset Management",
       "URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund",
       "Qualita": "NAV datato per ISIN; fonte pubblica"

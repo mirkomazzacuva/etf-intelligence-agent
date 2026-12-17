@@ -2,8 +2,8 @@
   "status": "success",
   "version": "AlphaForge v12 - Fineco NAV Reale",
   "message": "Portafoglio Fineco v12 aggiornato e dashboard generata.",
-  "started_at": "2026-12-17T18:26:02+00:00",
-  "finished_at": "2026-12-17T18:26:54+00:00",
+  "started_at": "2026-12-17T20:32:34+00:00",
+  "finished_at": "2026-12-17T20:33:20+00:00",
   "details": [
     {
       "script": "generate_real_portfolio.py",
