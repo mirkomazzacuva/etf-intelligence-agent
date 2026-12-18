@@ -1,11 +1,11 @@
 AlphaForge v11 Live Value Cockpit
-Aggiornato il 18/12/2026 18:08
+Aggiornato il 18/12/2026 20:30
 
 Capitale versato: 26200.0 EUR
-Valore attuale: 26546.23 EUR
-Margine netto: 304.23 EUR
-Proiezione 3M base: 28529.64 EUR
-Proiezione 1Y base: 34985.5 EUR
+Valore attuale: 26577.89 EUR
+Margine netto: 335.89 EUR
+Proiezione 3M base: 28574.57 EUR
+Proiezione 1Y base: 35076.72 EUR
 Decisione sintesi: Mantieni ma non aumentare le parti deboli
 
 Nota: il margine esatto richiede il controvalore Fineco reale. Le proiezioni sono scenari, non previsioni garantite.
@@ -13,7 +13,7 @@ Nota: il margine esatto richiede il controvalore Fineco reale. Le proiezioni son
 Decisioni per fondo:
 - Sustainable Future Connectivity FAM Fund: margine 26.63 EUR, 1Y 2690.57 EUR, Tieni PAC, non aumentare peso
 - FAM MSCI Emerging Markets Index Fund: margine -29.33 EUR, 1Y 2624.53 EUR, Tieni PAC, non aumentare peso
-- Core Dividend: margine 34.82 EUR, 1Y 5894.3 EUR, Tieni PAC, non aumentare peso
+- Core Dividend: margine 66.48 EUR, 1Y 5985.52 EUR, Tieni PAC, non aumentare peso
 - Fineco AM Passive Underlyings 7: margine 106.55 EUR, 1Y 6032.81 EUR, Tieni
 - Fineco AM Passive Underlyings 6: margine 106.55 EUR, 1Y 6032.81 EUR, Tieni
 - Fineco AM Passive Underlyings 8: margine 106.55 EUR, 1Y 6032.81 EUR, Tieni
