@@ -1,6 +1,6 @@
 {
   "version": "AlphaForge v9.1 News Radar",
-  "generated_at": "2026-12-22T15:02:10+00:00",
+  "generated_at": "2026-12-22T17:36:07+00:00",
   "disclaimer": "Il bias e' una lettura automatica di notizie e momentum, non una previsione o raccomandazione.",
   "funds": [
     {
@@ -43,16 +43,16 @@
       "ISIN": "IE000KTYLDC4",
       "Nome Strumento": "Fineco AM Passive Underlyings 6",
       "Categoria AlphaForge": "Multi asset prudente",
-      "News trovate": 5,
-      "News Score Totale": -4,
-      "Bias prossimi giorni": "Attenzione / pressione negativa",
-      "Cosa fare": "Scenario negativo: non aumentare esposizione, monitorare supporti/NAV"
+      "News trovate": 1,
+      "News Score Totale": 0,
+      "Bias prossimi giorni": "Neutro / da monitorare",
+      "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
     },
     {
       "ISIN": "IE000DWG3DP6",
       "Nome Strumento": "Fineco AM Passive Underlyings 8",
       "Categoria AlphaForge": "Multi asset crescita",
-      "News trovate": 1,
+      "News trovate": 5,
       "News Score Totale": 0,
       "Bias prossimi giorni": "Neutro / da monitorare",
       "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
