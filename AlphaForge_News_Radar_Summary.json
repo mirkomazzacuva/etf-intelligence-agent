@@ -1,13 +1,13 @@
 {
   "version": "AlphaForge v9.1 News Radar",
-  "generated_at": "2026-12-21T23:00:17+00:00",
+  "generated_at": "2026-12-22T01:28:48+00:00",
   "disclaimer": "Il bias e' una lettura automatica di notizie e momentum, non una previsione o raccomandazione.",
   "funds": [
     {
       "ISIN": "IE0003YRHWF4",
       "Nome Strumento": "Sustainable Future Connectivity FAM Fund",
       "Categoria AlphaForge": "Tecnologia e AI",
-      "News trovate": 2,
+      "News trovate": 1,
       "News Score Totale": 1,
       "Bias prossimi giorni": "Potenzialmente favorevole",
       "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
@@ -53,8 +53,8 @@
       "Nome Strumento": "Fineco AM Passive Underlyings 8",
       "Categoria AlphaForge": "Multi asset crescita",
       "News trovate": 5,
-      "News Score Totale": 0,
-      "Bias prossimi giorni": "Neutro / da monitorare",
+      "News Score Totale": 1,
+      "Bias prossimi giorni": "Potenzialmente favorevole",
       "Cosa fare": "Scenario neutro: continuare monitoraggio e confrontare con andamento fondi"
     },
     {
