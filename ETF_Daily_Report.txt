@@ -1,10 +1,10 @@
 AlphaForge v11 Live Value Cockpit
-Aggiornato il 29/12/2026 20:47
+Aggiornato il 29/12/2026 22:13
 
 Capitale versato: 26200.0 EUR
 Valore attuale: 27129.85 EUR
 Margine netto: 887.85 EUR
-Proiezione 3M base: 29177.3 EUR
+Proiezione 3M base: 29177.29 EUR
 Proiezione 1Y base: 35807.53 EUR
 Decisione sintesi: Mantieni ma non aumentare le parti deboli
 
