@@ -1,12 +1,12 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-31T18:56:21+01:00",
+    "updated_at_rome": "2026-12-31T21:32:06+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25920.11,
+    "market_value_eur": 25972.81,
     "cost_basis_eur": 25646.2,
-    "margin_eur": 273.91,
-    "margin_pct": 1.07,
+    "margin_eur": 326.61,
+    "margin_pct": 1.27,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
     "confirmed_initial_pac_principal_eur": 600.0,
@@ -30,11 +30,11 @@
       "Quote_attuali": 2.062,
       "Prezzo_medio_carico_EUR": 148.69059,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 275.63,
-      "Margine_EUR": -30.97,
-      "Rendimento_pct": -10.1,
-      "NAV_attuale_EUR": 133.67,
-      "Data_ultimo_dato": "2026-12-29",
+      "Controvalore_EUR": 275.51,
+      "Margine_EUR": -31.09,
+      "Rendimento_pct": -10.14,
+      "NAV_attuale_EUR": 133.612,
+      "Data_ultimo_dato": "2026-12-30",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -42,7 +42,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 42,
+      "Numero_punti_NAV": 43,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5"
     },
     {
@@ -99,11 +99,11 @@
       "Quote_attuali": 406.273,
       "Prezzo_medio_carico_EUR": 12.32176,
       "Costo_carico_EUR": 5006.0,
-      "Controvalore_EUR": 5205.98,
-      "Margine_EUR": 199.98,
-      "Rendimento_pct": 3.99,
-      "NAV_attuale_EUR": 12.814,
-      "Data_ultimo_dato": "2026-12-23",
+      "Controvalore_EUR": 5258.8,
+      "Margine_EUR": 252.8,
+      "Rendimento_pct": 5.05,
+      "NAV_attuale_EUR": 12.944,
+      "Data_ultimo_dato": "2026-12-28",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -111,7 +111,7 @@
       "PAC_mensile_EUR": 0.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 37,
+      "Numero_punti_NAV": 38,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4"
     },
     {
@@ -517,6 +517,14 @@
       "ISIN": "IE0003YRHWF4",
       "Data_NAV": "2026-12-29",
       "NAV_EUR": "133.670000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "IE0003YRHWF4",
+      "Data_NAV": "2026-12-30",
+      "NAV_EUR": "133.612000",
       "Fonte": "Fineco Asset Management",
       "URL": "https://finecoassetmanagement.com/it/archives/products/sustainable-future-connectivity-fam-fund-5",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
@@ -1517,6 +1525,14 @@
       "ISIN": "LU0981915779",
       "Data_NAV": "2026-12-23",
       "NAV_EUR": "12.814000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "LU0981915779",
+      "Data_NAV": "2026-12-28",
+      "NAV_EUR": "12.944000",
       "Fonte": "Fineco Asset Management",
       "URL": "https://finecoassetmanagement.com/it/archives/products/core-dividend-4",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
