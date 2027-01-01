@@ -1,12 +1,12 @@
 {
   "summary": {
     "version": "AlphaForge v12 - Fineco NAV Reale",
-    "updated_at_rome": "2026-12-31T22:51:44+01:00",
+    "updated_at_rome": "2027-01-01T01:40:20+01:00",
     "snapshot_date": "2026-10-29",
-    "market_value_eur": 25972.81,
+    "market_value_eur": 25966.65,
     "cost_basis_eur": 25646.2,
-    "margin_eur": 326.61,
-    "margin_pct": 1.27,
+    "margin_eur": 320.45,
+    "margin_pct": 1.25,
     "initial_oneoff_eur": 25000.0,
     "pac_monthly_eur": 300.0,
     "confirmed_initial_pac_principal_eur": 600.0,
@@ -53,11 +53,11 @@
       "Quote_attuali": 1.981,
       "Prezzo_medio_carico_EUR": 154.77031,
       "Costo_carico_EUR": 306.6,
-      "Controvalore_EUR": 281.34,
-      "Margine_EUR": -25.26,
-      "Rendimento_pct": -8.24,
-      "NAV_attuale_EUR": 142.022,
-      "Data_ultimo_dato": "2026-12-29",
+      "Controvalore_EUR": 281.97,
+      "Margine_EUR": -24.63,
+      "Rendimento_pct": -8.03,
+      "NAV_attuale_EUR": 142.338,
+      "Data_ultimo_dato": "2026-12-30",
       "Fonte_ultimo_dato": "Fineco Asset Management",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -65,7 +65,7 @@
       "PAC_mensile_EUR": 150.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 37,
+      "Numero_punti_NAV": 38,
       "Fonte_URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund"
     },
     {
@@ -76,11 +76,11 @@
       "Quote_attuali": 169.78,
       "Prezzo_medio_carico_EUR": 29.50288,
       "Costo_carico_EUR": 5009.0,
-      "Controvalore_EUR": 4988.13,
-      "Margine_EUR": -20.87,
-      "Rendimento_pct": -0.42,
-      "NAV_attuale_EUR": 29.38,
-      "Data_ultimo_dato": "2026-12-30",
+      "Controvalore_EUR": 4981.34,
+      "Margine_EUR": -27.66,
+      "Rendimento_pct": -0.55,
+      "NAV_attuale_EUR": 29.34,
+      "Data_ultimo_dato": "2026-12-31",
       "Fonte_ultimo_dato": "Borsa Italiana",
       "Qualita_ultimo_dato": "NAV datato per ISIN; fonte pubblica",
       "Aggiornamento": "NAV pubblico/registrato, nuove quote solo se dichiarate",
@@ -88,7 +88,7 @@
       "PAC_mensile_EUR": 0.0,
       "Versamenti_post_snapshot_EUR": 0.0,
       "Nuove_quote_registrate": 0.0,
-      "Numero_punti_NAV": 45,
+      "Numero_punti_NAV": 46,
       "Fonte_URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it"
     },
     {
@@ -874,6 +874,14 @@
       "Qualita": "NAV datato per ISIN; fonte pubblica"
     },
     {
+      "ISIN": "IE00BD2PJG29",
+      "Data_NAV": "2026-12-30",
+      "NAV_EUR": "142.338000",
+      "Fonte": "Fineco Asset Management",
+      "URL": "https://finecoassetmanagement.com/it/archives/products/fam-msci-emerging-markets-index-fund",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
       "ISIN": "LU0261952682",
       "Data_NAV": "2026-09-11",
       "NAV_EUR": "29.330",
@@ -1229,6 +1237,14 @@
       "ISIN": "LU0261952682",
       "Data_NAV": "2026-12-30",
       "NAV_EUR": "29.380000",
+      "Fonte": "Borsa Italiana",
+      "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
+      "Qualita": "NAV datato per ISIN; fonte pubblica"
+    },
+    {
+      "ISIN": "LU0261952682",
+      "Data_NAV": "2026-12-31",
+      "NAV_EUR": "29.340000",
       "Fonte": "Borsa Italiana",
       "URL": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FIDES50.html?lang=it",
       "Qualita": "NAV datato per ISIN; fonte pubblica"
