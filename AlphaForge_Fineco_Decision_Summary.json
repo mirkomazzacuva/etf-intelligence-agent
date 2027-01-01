@@ -1,6 +1,6 @@
 {
   "version": "AlphaForge v11 Live Value Cockpit",
-  "generated_at_rome": "2027-01-01T21:52:38+01:00",
+  "generated_at_rome": "2027-01-01T23:14:55+01:00",
   "data_analisi": "2027-01-01",
   "latest_proxy_date": "2027-01-01",
   "investito_iniziale_eur": 25000.0,
@@ -11,7 +11,7 @@
   "margine_netto_eur": 913.79,
   "margine_netto_pct": 3.45,
   "proiezione_3m_base_eur": 29498.26,
-  "proiezione_1y_base_eur": 36060.88,
+  "proiezione_1y_base_eur": 36060.87,
   "fonte_prevalente": "Fineco manuale se compilato; altrimenti proxy live automatico",
   "decisione_sintesi": "Mantieni ma non aumentare le parti deboli",
   "messaggio": "Streamlit aggiorna dati/proxy all'apertura. Il controvalore Fineco esatto richiede export o inserimento dei valori reali; il proxy live e' una stima di mercato."
